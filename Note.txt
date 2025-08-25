@@ -1,0 +1,9 @@
+This two are seperate project but integrated with each other
+
+>> first run sale simualtor 
+>> use /add api and semd data through Json from postman tool
+>> use SAleDetails  api and getallsaledetails api to check detai
+
+>> Run PdfGenerator and hit /generate api
+
+>All required url and other detaila are provided in project details files

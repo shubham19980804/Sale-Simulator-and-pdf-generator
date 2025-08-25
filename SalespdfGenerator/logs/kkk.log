@@ -1,0 +1,96 @@
+2025-08-25T00:21:09.167+05:30  INFO 3068 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 3068 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:21:09.199+05:30 DEBUG 3068 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:21:09.202+05:30  INFO 3068 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:21:23.715+05:30  INFO 3068 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 15.985 seconds (process running for 17.331)
+2025-08-25T00:23:47.683+05:30  INFO 1724 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 1724 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:23:47.688+05:30 DEBUG 1724 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:23:47.692+05:30  INFO 1724 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:23:58.794+05:30 ERROR 1724 --- [SalespdfGenerator] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.lib.controller.PdfController required a bean of type 'com.lib.service.Service1Client' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.lib.service.Service1Client' in your configuration.
+
+2025-08-25T00:24:45.437+05:30  INFO 6424 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 6424 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:24:45.442+05:30 DEBUG 6424 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:24:45.445+05:30  INFO 6424 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:24:57.725+05:30  INFO 6424 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 13.389 seconds (process running for 14.399)
+2025-08-25T00:35:45.893+05:30  INFO 1360 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Starting SalespdfGeneratorApplicationTests using Java 21.0.8 with PID 1360 (started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:35:45.897+05:30 DEBUG 1360 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:35:45.899+05:30  INFO 1360 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:35:57.905+05:30  INFO 1360 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Started SalespdfGeneratorApplicationTests in 12.793 seconds (process running for 15.302)
+2025-08-25T00:36:22.271+05:30  INFO 10688 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 10688 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:36:22.281+05:30 DEBUG 10688 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:36:22.284+05:30  INFO 10688 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:36:35.517+05:30  INFO 10688 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 14.303 seconds (process running for 15.41)
+2025-08-25T00:39:54.914+05:30  INFO 4548 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 4548 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:39:54.919+05:30 DEBUG 4548 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:39:54.922+05:30  INFO 4548 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:40:08.263+05:30 ERROR 4548 --- [SalespdfGenerator] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.lib.service.Service1Client required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2025-08-25T00:41:56.619+05:30  INFO 8880 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 8880 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T00:41:56.630+05:30 DEBUG 8880 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T00:41:56.633+05:30  INFO 8880 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T00:42:14.054+05:30  INFO 8880 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 19.352 seconds (process running for 21.108)
+2025-08-25T17:05:43.046+05:30  INFO 10084 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 10084 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T17:05:43.054+05:30 DEBUG 10084 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T17:05:43.057+05:30  INFO 10084 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T17:05:56.019+05:30  INFO 10084 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 13.845 seconds (process running for 14.889)
+2025-08-25T17:22:20.657+05:30  INFO 4496 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Starting SalespdfGeneratorApplicationTests using Java 21.0.8 with PID 4496 (started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T17:22:20.660+05:30 DEBUG 4496 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T17:22:20.661+05:30  INFO 4496 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T17:22:31.764+05:30  INFO 4496 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Started SalespdfGeneratorApplicationTests in 11.728 seconds (process running for 13.769)
+2025-08-25T17:24:24.879+05:30  INFO 8176 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 8176 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T17:24:24.885+05:30 DEBUG 8176 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T17:24:24.887+05:30  INFO 8176 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T17:24:37.310+05:30  INFO 8176 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 13.539 seconds (process running for 14.641)
+2025-08-25T17:54:28.996+05:30  INFO 2904 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 2904 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T17:54:29.000+05:30 DEBUG 2904 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T17:54:29.003+05:30  INFO 2904 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T17:54:40.389+05:30  INFO 2904 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 12.729 seconds (process running for 14.387)
+2025-08-25T18:02:40.249+05:30  INFO 11776 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Starting SalespdfGeneratorApplicationTests using Java 21.0.8 with PID 11776 (started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:02:40.253+05:30 DEBUG 11776 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:02:40.255+05:30  INFO 11776 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:02:54.764+05:30  INFO 11776 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Started SalespdfGeneratorApplicationTests in 15.285 seconds (process running for 19.851)
+2025-08-25T18:03:17.934+05:30  INFO 7980 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 7980 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:03:17.938+05:30 DEBUG 7980 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:03:17.941+05:30  INFO 7980 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:03:31.476+05:30  INFO 7980 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 14.58 seconds (process running for 15.56)
+2025-08-25T18:05:24.721+05:30  INFO 11732 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 11732 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:05:24.726+05:30 DEBUG 11732 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:05:24.730+05:30  INFO 11732 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:05:38.444+05:30  INFO 11732 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 14.779 seconds (process running for 15.783)
+2025-08-25T18:26:35.459+05:30  INFO 6664 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Starting SalespdfGeneratorApplicationTests using Java 21.0.8 with PID 6664 (started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:26:35.462+05:30 DEBUG 6664 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:26:35.463+05:30  INFO 6664 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:26:47.031+05:30  INFO 6664 --- [SalespdfGenerator] [main] c.lib.SalespdfGeneratorApplicationTests  : Started SalespdfGeneratorApplicationTests in 12.157 seconds (process running for 15.005)
+2025-08-25T18:27:16.064+05:30  INFO 10028 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 10028 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:27:16.069+05:30 DEBUG 10028 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:27:16.073+05:30  INFO 10028 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:27:27.567+05:30  INFO 10028 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 12.387 seconds (process running for 13.297)
+2025-08-25T18:46:29.499+05:30  INFO 1700 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Starting SalespdfGeneratorApplication using Java 21.0.8 with PID 1700 (D:\Project\new_workspace\SalespdfGenerator\target\classes started by Shubham in D:\Project\new_workspace\SalespdfGenerator)
+2025-08-25T18:46:29.505+05:30 DEBUG 1700 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2025-08-25T18:46:29.509+05:30  INFO 1700 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T18:46:40.878+05:30  INFO 1700 --- [SalespdfGenerator] [restartedMain] com.lib.SalespdfGeneratorApplication     : Started SalespdfGeneratorApplication in 12.353 seconds (process running for 13.273)

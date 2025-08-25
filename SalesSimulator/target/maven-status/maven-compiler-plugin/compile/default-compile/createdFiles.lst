@@ -1,0 +1,5 @@
+com\lib\model\Sale.class
+com\lib\repository\SaleRepository.class
+com\lib\ServletInitializer.class
+com\lib\SalesSimulatorApplication.class
+com\lib\controller\SaleController.class

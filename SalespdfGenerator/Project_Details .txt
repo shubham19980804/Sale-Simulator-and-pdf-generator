@@ -1,0 +1,42 @@
+PDFGenrator :
+	THIS PROJECT HAS TOW SERVICES 
+		1.  "/updateDate"  IN THIS SERVICES PDF FROM RESOURCE FOLDER IS TAKEN AND IN API ENDPOING
+					TWOW OLD AND NEW DATE AS BELOW PARA METER AARE ACCEPTED AND UPDATED IN EXISITNG PDF FILE
+					FILE PATH AND NAME IS MENTIONED IN PDFGENERATION SERICE CLASS AND PDF FILE KEPT IN RESOURCE FOLDER
+					
+>>Use either URL of below
+http://localhost:8081/SalespdfGenerator-1.0-SNAPSHOT/pdf-service/updateDate
+/pdf-service/updateDate
+http://localhost:8081/pdf-service/updateDate
+
+use PARAM in postmand use below key and give any date value
+oldDate
+newDate 
+or 
+http://localhost:8081/pdf-service/updateDate?newDate=6-Aug-2025&oldDate=7-Aug-2025
+
+
+------------------------------------------------------------------------------------------------------
+
+2. SECOND SERVICE IS "/generate"  :- 
+		THIS SERVICE IS DEPENDENT ON SaleSimulator PROJECT.
+		WHATEVER SALES DATA ENTERED IN db FROM SaleSimulator APP 
+		THIS DATA IS FETCH AND PDF IS GENERATED OF THAT SALES  DATA
+
+
+>> USE BELOW URL
+http://localhost:8081/pdf-service/generate
+------------------------------------------------------------------------------------------------------
+
+Important Points.;- 
+
+ A) IN ORDER TO USE /generate API  SalesSimulator MUST BE RUNING.
+	WHEN YOU HIT THE URL REQUEST GOES TO SalesSimulator controller 
+	and  THEN FROM CONTROLL 	fetch sales details method is called.
+	
+ B)  We are using port 8081 becase 8080 is used by salesSimulator app since both 
+application are runing on same machine.
+If we want we can change port of url in application.properoties file and serice1.url properoty in simualtor application 
+
+flow is :- hit /generate API  request is tranfered to SaleSimulator application (whic configuration is done in pdfGenration app only using serice1.url properties)
+  once sales details are fetched from db then pdf of entier sales report is generateed

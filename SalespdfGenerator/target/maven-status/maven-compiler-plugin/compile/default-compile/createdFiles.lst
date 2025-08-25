@@ -1,0 +1,8 @@
+com\lib\service\PdfGeneratorService.class
+com\lib\controller\PdfController.class
+com\lib\ServletInitializer.class
+com\lib\service\Service1Client$1.class
+com\lib\service\Service1Client.class
+com\lib\model\Sale.class
+com\lib\configuration\PdfConfiguration.class
+com\lib\SalespdfGeneratorApplication.class

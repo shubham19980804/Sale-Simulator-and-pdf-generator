@@ -1,0 +1,29 @@
+
+
+SalesSimulator
+
+http://localhost:8080/saleDetails/add
+
+{
+    "name": "ABCDAXSH",
+    "quantity": 2,
+    "price":500,
+    "version": 1.0
+}
+
+>> TO ACCESS ALL DATA USE BELOW API
+http://localhost:8080/saleDetails/getAllSaledetails
+
+-----------------------------------------------------------------------------
+Important Note:= 
+THERE IS ANOTER PROJECT AS PdfGenerator THAT PROJECT HAS INTEGRATION with THIS PROJECT
+WHATEVER DATA INSERTED INTO DB FROM THIS PROJECT THE PDF FILE OR REPORT OF SALES CAN BE GENERATED 
+FROM THAT PRIJECT USING /generate 	api.
+>> run pdfGenrator project and hit http://localhost:8080/pdf-service/generate url
+
+---------------------------------------------------------------------------------------
+Flow:-   
+--Start this app use api to enter data in db
+--start PDFGnerator application 
+-- hit generate api of that app pdf will get generated
+
